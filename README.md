@@ -8,7 +8,8 @@ The application displays a colorful ice cream design using a 24 × 24 pixel grid
 
 🖼️ Project Preview
 
-"Sweet Ice Cream Pixel Art Gallery Card" (sweet-ice-cream-project.jpg)
+"Sweet Ice Cream Pixel Art Gallery Card" 
+
 
 ✨ Key Features
 
