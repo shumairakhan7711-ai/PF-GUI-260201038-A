@@ -37,6 +37,21 @@ The application displays a colorful ice cream design using a 24 × 24 pixel grid
 - Semester: 1st
 - Section: A
 - Course: Programming Fundamentals
+⚙️ Build Instructions
+
+To build the Pixel Art Gallery project, open the terminal in the project directory and compile the source code using the following command:
+
+g++ main.cpp -o main.exe -lraylib -lopengl32 -lgdi32 -lwinmm
+
+This command compiles the C++ source file and links the required raylib libraries.
+
+▶️ Run the Project
+
+After successful compilation, execute the following command in the terminal to launch the application:
+
+.\main.exe
+
+The Pixel Art Gallery window will open, displaying the Sweet Ice Cream pixel art design.
 
 🎯 Learning Outcomes
 
